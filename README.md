@@ -77,8 +77,7 @@ Se abre el navegador: entrá con tu cuenta de Google. Para comprobar: `agy login
 
 ### 4. Instalar el plugin en Claude Code
 
-**Desde GitHub.** El repositorio es privado, así que primero hace falta iniciar sesión en GitHub
-(ver el paso 4b):
+**Desde GitHub** (no hace falta cuenta de GitHub):
 ```
 claude plugin marketplace add ribottagaston/gemini-delegate
 ```
@@ -93,14 +92,6 @@ claude plugin marketplace add "RUTA\A\gemini-delegate"
 ```
 claude plugin install gemini-delegate@gemini-delegate
 ```
-
-### 4b. Iniciar sesión en GitHub (solo para instalar desde el repositorio privado)
-1. Instalá GitHub CLI: `winget install --id GitHub.cli -e`
-2. Abrí un **CMD nuevo** y escribí `gh auth login --web`.
-3. Respondé **Enter** a todo: HTTPS y *Set up gh as your Git credential helper*.
-4. Aparece `One-time code (XXXX-XXXX) copied to clipboard`. Apretá Enter y se abre
-   `github.com/login/device`. Pegá el código y tocá **Continue** y después **Authorize**.
-5. El CMD tiene que decir **`Logged in as tu-usuario`**.
 
 ### 5. Activarlo
 - **Cerrá Claude Code por completo** y volvé a abrirlo. En la app de escritorio, cerrala también
