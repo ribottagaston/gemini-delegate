@@ -1,0 +1,17 @@
+{
+  "name": "gemini-delegate",
+  "owner": {
+    "name": "Dancing Toys"
+  },
+  "metadata": {
+    "description": "Plugins para repartir trabajo entre Claude Code y Gemini CLI."
+  },
+  "plugins": [
+    {
+      "name": "gemini-delegate",
+      "source": "./plugins/gemini-delegate",
+      "description": "Claude organiza y piensa; las tareas de volumen (leer y resumir archivos largos, traducir, reformatear, generar variantes) se las pasa a Gemini CLI para ahorrar tokens de Claude.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Casos y datos propios de cada usuario: no se publican
+casos-locales.md
+node_modules/
+.DS_Store
+Thumbs.db
