@@ -1,7 +1,7 @@
 {
   "name": "gemini-delegate",
   "owner": {
-    "name": "Dancing Toys"
+    "name": "ribottagaston"
   },
   "metadata": {
     "description": "Plugins para repartir trabajo entre Claude Code y Gemini CLI."

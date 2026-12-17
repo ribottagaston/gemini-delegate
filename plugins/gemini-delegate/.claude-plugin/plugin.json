@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Claude organiza y piensa; las tareas de volumen (leer y resumir archivos largos, traducir, reformatear, generar variantes) se las pasa a Gemini CLI para ahorrar tokens de Claude.",
   "author": {
-    "name": "Dancing Toys"
+    "name": "ribottagaston"
   },
   "license": "MIT",
   "keywords": ["gemini", "delegation", "tokens", "cost"]
